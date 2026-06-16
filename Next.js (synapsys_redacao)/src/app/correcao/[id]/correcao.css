@@ -1,0 +1,406 @@
+  .correcaoPage {
+  background: url('/fundo_metas.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.topoCard {
+  width: 80%;
+  max-width: 1000px;
+  margin: 40px auto 0;
+  padding: 24px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 102, 255, 0.4);
+  box-shadow: 0 0 30px rgba(0, 102, 255, 0.15), 0 10px 40px rgba(0, 0, 0, 0.35);
+  transition: all 0.4s ease;
+}
+
+.topoCard::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(
+    circle,
+    rgba(0, 102, 255, 0.18),
+    transparent 70%
+  );
+  top: -150px;
+  right: -100px;
+  pointer-events: none;
+}
+
+.topoCard::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.05),
+    transparent
+  );
+  transform: translateX(-100%);
+  transition: 0.8s;
+}
+
+.topoCard:hover::after {
+  transform: translateX(100%);
+}
+
+.topoCard:hover {
+  transform: translateY(-8px);
+  border-color: #2563eb;
+  box-shadow:0 0 40px rgba(37, 99, 235, 0.3), 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.steps-icon {
+  width: 45px;
+  height: 45px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  color: #123cc7;
+  background: linear-gradient(135deg,rgba(18, 60, 199, 0.08),rgba(18, 60, 199, 0.16));
+  border: 1px solid rgba(18, 60, 199, 0.25);
+  border-radius: 50%;
+  box-shadow:inset 0 0 8px rgba(18, 60, 199, 0.05),0 2px 8px rgba(18, 60, 199, 0.08);
+  margin-right: 12px;
+}
+
+.labelTema {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #60a5fa;
+}
+
+.temaTitulo {
+  margin-right: 50px;
+  font-size: 30px;
+  line-height: 1.2;
+  color: white;
+  text-shadow:0 0 15px rgba(59, 130, 246, 0.3);
+}
+
+.notaBox {
+  min-width: 160px;
+  padding: 15px;
+  border-radius: 20px;
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.4);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  box-shadow:inset 0 0 15px rgba(37, 99, 235, 0.15),0 0 20px rgba(37, 99, 235, 0.15);
+}
+
+.notaBox span {
+  color: #93c5fd;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.notaBox h2 {
+  margin-top: 6px;
+  font-size: 42px;
+  color: white;
+  text-shadow:0 0 15px rgba(59, 130, 246, 0.6);
+}
+
+.conteudo {
+  display: flex;
+  gap: 80px;
+  padding: 40px 80px 40px 80px;
+}
+
+.redacaoCard {
+  width: 1000px;
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,.05);
+}
+
+.redacaoHeader {
+  background: linear-gradient(
+    135deg,
+    #1d4ed8,
+    #2563eb,
+    #1d4ed8
+  );
+  padding: 18px 25px;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  font-family: "Space Grotesk", sans-serif;
+  color: white;
+  box-shadow:0 4px 20px rgba(37, 99, 235, 0.35);
+}
+
+.redacaoArea {
+  width: 100%;
+  height: 900px;
+  border: none;
+  outline: none;
+  resize: none;
+  padding: 35px;
+  font-size: 16px;
+  line-height: 34px;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 33px,
+    #e4e8f5 34px
+  );
+  color: #000;
+  text-align: justify;
+}
+
+.lateral {
+  margin: 0px auto;
+  padding: 0px 20px;
+  width: 1000px;
+}
+
+.resumoCard {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,.05);
+}
+
+.resumoCard h3 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: fit-content;
+  font-size: 35px;
+  font-weight: 700;
+  font-family: "Montserrat", sans-serif;
+  color: #123cc7;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
+
+.resumoCard h3 i {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  color: #123cc7;
+  background: linear-gradient(135deg,rgba(18, 60, 199, 0.08),rgba(18, 60, 199, 0.18));
+  border: 1px solid rgba(18, 60, 199, 0.35);
+  border-radius: 50%;
+  box-shadow: 0 0 18px rgba(18, 60, 199, 0.18), inset 0 0 12px rgba(18, 60, 199, 0.08);
+}
+
+.resumoCard p {
+  color: #000;
+  text-align: justify;
+  line-height: 1.7;
+  font-weight: 500;
+  font-size: 17px;
+  font-family: "Montserrat", sans-serif;
+  margin-right: 10px;
+}
+
+.competenciaCard {
+  border: none !important;
+  border-radius: 18px !important;
+  overflow: hidden;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.05);
+}
+
+.faq-correcao {
+  background: white !important;
+  box-shadow: none !important;
+  padding: 22px !important;
+}
+
+.faq-correcao-item {
+  margin-bottom: 10px !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+  border: none !important;
+}
+
+.faq-correcao:not(.collapsed) {
+  background: #f8faff !important;
+}
+
+.accordion-body-correcao {
+  background: #fafcff;
+  padding: 10px 30px 30px 30px;
+  text-align: justify;
+  color: #000;
+  font-weight: 500;
+  line-height: 1.7;
+  font-size: 16px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.notaCompetencia {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 50px;
+  padding: 8px 16px;
+  font-weight: 700;
+  font-size: 15px;
+  color: #123cc7;
+  background: rgba(18, 60, 199, 0.12);
+  border: 1px solid rgba(18, 60, 199, 0.3);
+  border-radius: 999px;
+  box-shadow: 0 0 12px rgba(18, 60, 199, 0.12);
+}
+
+.competenciaHeader {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  padding: 0px 30px 0px 0px;
+}
+
+.competenciaHeader span:first-child {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: "Space Grotesk", sans-serif;
+  color: #0f172a;
+  line-height: 1;
+  margin: 0;
+}
+
+.competenciaNotaArea {
+  min-width: 220px;
+}
+
+.notaLinha {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.progress {
+  width: 250px;
+  height: 10px !important;
+  border-radius: 20px;
+  background: #e5e7eb !important;
+}
+
+.progress-bar {
+  border-radius: 20px;
+  background: linear-gradient(
+    90deg,
+    #123cc7,
+    #2061ec,
+    #1377f1
+  ) !important;
+  box-shadow:0 0 10px rgba(18, 60, 199, 0.25),0 0 20px rgba(18, 60, 199, 0.15);
+}
+
+.notaCompetencia {
+  min-width: 65px;
+  font-size: 14px;
+  color: #123cc7;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.loading-container {
+  min-height: 80vh;
+  background-color: #f4f7fc;
+  font-family: 'Inter', 'Segoe UI', sans-serif; 
+}
+
+.spinner-custom {
+  width: 60px;
+  height: 60px;
+  border: 6px solid #e0e8f5;
+  border-top: 6px solid #003cff;
+  border-radius: 50%;
+  animation: girar 1s linear infinite;
+}
+
+@keyframes girar {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-titulo {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.loading-texto {
+  color: #64748b;
+  font-size: 1.1rem;
+  max-width: 450px;
+  line-height: 1.6;
+}
+
+.topBar {
+  width: min(90%, 1000px);
+  margin: 30px auto 15px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btnTopo {
+  position: absolute;
+  top: 120px;
+  right: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #4f8cff, #2563eb);
+  color: #fff;
+  border: none;
+  border-radius: 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  box-shadow:0 8px 20px rgba(37, 99, 235, 0.25), 0 4px 10px rgba(37, 99, 235, 0.15);
+  transition: all 0.3s ease;
+}
+
+.btnTopo:hover {
+  transform: translateY(-4px);
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.35), 0 8px 15px rgba(37, 99, 235, 0.2);
+}
+
+.btnTopo:active {
+  transform: translateY(-1px);
+}
+
+.btnTopo i {
+  font-size: 1.1rem;
+}
+
+.seta-icone{
+  margin-left: 5px;
+}

@@ -1,0 +1,182 @@
+.pagina-cadastro {
+  background: url("/fundo.png") no-repeat center center fixed;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  font-family: Arial, sans-serif;
+}
+
+.cadastro-card {
+  position: relative;
+  overflow: visible;
+  background: rgba(10, 25, 40, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 40px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  max-width: 1000px;
+  width: 100%;
+}
+
+.position-absolute{
+  top: -70px;
+  left: 45%;
+  transform: translateX(-50%);
+  z-index: 999;
+}
+
+.img-logo{
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  background-color: rgba(10, 25, 40, 0.88);
+  border-radius: 50%;
+  padding: 10px;
+  position: relative;
+  z-index: 999;
+}
+
+.cadastro-wrapper {
+  padding: 20px;
+}
+
+.subtitulo {
+  letter-spacing: 3px;
+  opacity: 0.7;
+  text-transform: uppercase;
+  margin-top: 25px;
+  font-size: 13px;
+}
+
+.titulo {
+  font-size: 40px;
+  margin: 0;
+}
+
+.titulo span {
+  background: linear-gradient(to right, #46c6f8, #0077b6);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.linha-cadastro {
+  height: 260px;
+  width: 2px;
+  background: linear-gradient(#ffffff20,#0077b6,#ffffff20);
+}
+
+.form-area {
+  padding: 10px 30px;
+}
+
+.form-label {
+  margin-left: 20px;
+}
+
+.input-style {
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  padding: 12px;
+  transition: 0.2s ease;
+  margin-left: 20px;
+}
+
+.input-style::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.input-style:focus {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: #0077b6;
+  box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.25);
+  color: white;
+}
+
+.btn-cadastro {
+  background: linear-gradient(to right, #46c6f8, #0077b6);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-size: 14px;
+  transition: 0.2s ease;
+  margin-left: 20px;
+}
+
+.btn-cadastro:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 119, 182, 0.3);
+}
+
+.popup-cadastro {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 18px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  z-index: 9999;
+}
+
+.fadeIn {
+  animation: fadeIn 0.25s ease forwards;
+}
+
+.fadeOut {
+  animation: fadeOut 0.25s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-10px);
+  }
+}
+
+.popup-cadastro.error {
+  background: #c0392b;
+}
+
+.popup-cadastro.success {
+  background: #00973f;
+}
+
+
+
+.link-cadastro{
+  color: #0096c7;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 10px;
+  display: inline-block;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+.link-cadastro:hover {
+  text-decoration: underline;
+}
